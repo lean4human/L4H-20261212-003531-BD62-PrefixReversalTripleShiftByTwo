@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-003531-BD62-PrefixReversalTripleShiftByTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every $n,m,k\\in\\mathbb N$ with $2\\le k<m<n$ and $n$ congruent to $0$ or $1$ modulo $4$, the conjecture asserts that\n$$\n\\bigl\\langle r_n^{(n)},r_m^{(n)},r_k^{(n)}\\bigr\\rangle=\\operatorname{Sym}_n\n\\quad\\Longrightarrow\\quad\n\\bigl\\langle r_{n+2}^{(n+2)},r_{m+2}^{(n+2)},r_{k+2}^{(n+2)}\\bigr\\rangle=\\operatorname{Sym}_{n+2}.\n$$\nProve this implication or give a counterexample.",
+          "title": "Shifting generating triples of prefix reversals by two (Conjecture 3)",
+          "value": "The conjecture would show that a generating triple in either of the two specified degree classes continues to generate the larger symmetric group when all three prefix lengths increase by two."
+        },
+        "zh": {
+          "statement": "对任意 $n,m,k\\in\\mathbb N$，若 $2\\le k<m<n$，且 $n$ 除以 $4$ 的余数为 $0$ 或 $1$，则猜想断言\n$$\n\\bigl\\langle r_n^{(n)},r_m^{(n)},r_k^{(n)}\\bigr\\rangle=\\operatorname{Sym}_n\n\\quad\\Longrightarrow\\quad\n\\bigl\\langle r_{n+2}^{(n+2)},r_{m+2}^{(n+2)},r_{k+2}^{(n+2)}\\bigr\\rangle=\\operatorname{Sym}_{n+2}.\n$$\n请证明该蕴含式，或给出反例。",
+          "title": "前缀反转生成三元组的加二移位（猜想三）",
+          "value": "若此猜想成立，在指定的两个次数同余类中，三个前缀长度同时增加二后，生成三元组仍能生成相应的更高次数的对称群。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Saúl A. Blanco",
+          "Mikhail P. Golubyatnikov",
+          "Elena V. Konstantinova",
+          "Natalia V. Maslova",
+          "Luka A. Nikiforov"
+        ],
+        "locator": "Conjecture Three on page seventeen in the subsection on generating sets.",
+        "path": "README.md",
+        "prior_credit": "Saúl A. Blanco, Mikhail P. Golubyatnikov, Elena V. Konstantinova, Natalia V. Maslova, and Luka A. Nikiforov formulated this conjecture and reported computational evidence in their paper.",
+        "revision": "84a761ad9c49b66aec3b1fb384182d4679cbb30b",
+        "sha256": "b3e01a65f016d17831e105239959135948ecd12395030b8f3a80e22dafa8204a"
+      },
+      "state": "preparing",
+      "target_digest": "7bacf1aea4719c3cbc9814b9b675de927de09c6ce1cf5d15da8beaafe367c38a"
+    }
+  }
 }
